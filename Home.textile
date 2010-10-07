@@ -1,3 +1,1 @@
 Welcome to the lotr2 wiki!
-
-Does this work?  $x^2 - 2x + 5$.
