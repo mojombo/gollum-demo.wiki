@@ -2,4 +2,4 @@ Welcome to the lotr2 wiki!
 
 [[https://github.com/mojombo/gollum-demo/raw/master/Mordor/eye.jpg]]
 
-see [[pod.pod]]
+see [[pod]] for some peeeeerl
