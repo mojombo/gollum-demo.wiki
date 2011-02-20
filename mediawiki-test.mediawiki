@@ -1,4 +1,3 @@
-{{Multiple issues|external links =June 2010|cleanup =May 2010}}
 A '''technological singularity''' is a hypothetical event occurring when [[technological progress]] becomes so rapid that it makes the future after the singularity qualitatively different and harder to predict. Many of the most recognized writers on the singularity, such as [[Vernor Vinge]] and [[Ray Kurzweil]], define the concept in terms of the technological creation of [[superintelligence]], and allege that a post-singularity world would be unpredictable to humans due to an inability of human beings to imagine the intentions or capabilities of superintelligent entities.<ref name="vinge1993">Vinge, Vernor. [http://www-rohan.sdsu.edu/faculty/vinge/misc/singularity.html "The Coming Technological Singularity: How to Survive in the Post-Human Era"]</ref><ref>Ray Kurzweil, The Singularity is Near, pp. 135-136. Penguin Group, 2005.</ref><ref name="singinst.org"/> Some writers use "the singularity" in a broader way to refer to any radical changes in our society brought about by new technologies such as [[molecular nanotechnology]],<ref>http://www.hplusmagazine.com/articles/nano/singularity-nanotech-or-ai</ref><ref name="yudkowsky.net">[[Eliezer Yudkowsky|Yudkowsky, Eliezer]]. [http://yudkowsky.net/singularity/schools The Singularity: Three Major Schools]</ref><ref>[[Anders Sandberg|Sandberg, Anders]]. [http://agi-conf.org/2010/wp-content/uploads/2009/06/agi10singmodels2.pdf An overview of models of technological singularity]</ref> although Vinge and other prominent writers specifically state that without superintelligence, such changes would not qualify as a true singularity.<ref name="vinge1993" /> Many writers also tie the singularity to observations of exponential growth in various technologies (with [[Moore's Law]] being the most prominent example), using such observations as a basis for predicting that the singularity is likely to happen sometime within the 21st century.<ref name="yudkowsky.net" /><ref name="kurzweilai.net">http://www.kurzweilai.net/max-more-and-ray-kurzweil-on-the-singularity-2</ref>
 
 [[Vernor Vinge]] proposed that the creation of superhuman intelligence would represent a breakdown in the ability of humans to model the future thereafter. He was the first to use the term "singularity" for this notion, in a 1983 article, and a later 1993 article entitled "The Coming Technological Singularity: How to Survive in the Post-Human Era" was widely disseminated on the [[World Wide Web]] and helped to popularize the idea.<ref>Dooling, Richard. ''Rapture for the Geeks: When AI Outsmarts IQ'' (2008), [http://books.google.com/books?id=VbBRsv1lxsUC&lpg=PP1&pg=PA89#v=onepage&q&f=false p. 89]</ref> Vinge also compared the event of a technological singularity to the breakdown of the predictive ability of [[physics]] at the [[gravitational singularity|space-time singularity]] beyond the [[event horizon]] of a [[black hole]].<ref name="singinst.org">http://singinst.org/overview/whatisthesingularity</ref>
@@ -634,14 +633,3 @@ The plot of an episode of the TV program ''[[The Big Bang Theory]]'' (season 4, 
 [[ja:技術的特異点]]
 [[pl:Technologiczna osobliwość]]
 [[pt:Singularidade tecnológica]]
-[[ro:Singularitate tehnologică]]
-[[ru:Технологическая сингулярность]]
-[[simple:Technological singularity]]
-[[sk:Technologická singularita]]
-[[fi:Teknologinen singulariteetti]]
-[[sv:Teknologisk singularitet]]
-[[ta:நுட்பியல் ஒற்றைப்புள்ளி]]
-[[tt:Технология сингулярлыгы]]
-[[uk:Технологічна сингулярність]]
-[[vi:Điểm kỳ dị công nghệ]]
-[[zh:技术奇异点]]
