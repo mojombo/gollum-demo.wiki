@@ -1,4 +1,3 @@
-
 ```js
 function cool(param) {
     alert(param + " dude");
