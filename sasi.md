@@ -10,11 +10,11 @@ Here are some pictures of the Eye of Sauron!
 
 Just the photo.
 
-[[/Mordor/eye.jpg]]
+[[https://github.com/mojombo/gollum-demo/blob/master/Mordor/eye.jpg]]
 
 With alt.
 
-[[/Mordor/eye.jpg|alt=Eye of Sauron]]
+[[https://raw.github.com/mojombo/gollum-demo/blob/master/Mordor/eye.jpg|alt=Eye of Sauron]]
 
 With frame and caption.
 
