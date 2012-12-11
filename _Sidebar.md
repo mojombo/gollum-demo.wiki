@@ -4,4 +4,4 @@ test sidebar
 
 [[mediawiki-test]]
 
-[[This-too-shall-pass]]
+[[This too shall pass]]
