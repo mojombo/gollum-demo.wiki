@@ -1,4 +1,4 @@
-Test sidebar 
+test sidebar 
 
 [[demo]]
 
