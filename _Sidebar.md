@@ -5,3 +5,5 @@ test sidebar
 [[mediawiki-test]]
 
 [[This too shall pass]]
+
+[[back]]
