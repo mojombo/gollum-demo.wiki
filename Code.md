@@ -5,6 +5,6 @@
     {
         // The DOM (document object model) is constructed
         // We will initialize and run our plugin here
-    }
+    })
   </script>
 ```
