@@ -2,6 +2,3 @@ One
 [[/Mordor/eye.jpg]]
 Two
 [[Mordor/eye.jpg]]
-
-image:Mordor/eye.jpg[]
-image:/Mordor/eye.jpg[]
