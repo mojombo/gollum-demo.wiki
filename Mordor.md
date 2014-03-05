@@ -2,7 +2,7 @@ Here are some pictures of the Eye of Sauron!
 
 Just the photo.
 
-![Eye of Sauron](/Mordor/eye.jpg)
+![Eye of Sauron](https://raw.github.com/mojombo/gollum-demo/master/Mordor/eye.jpg)
 
 With alt.
 
