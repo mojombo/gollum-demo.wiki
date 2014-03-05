@@ -2,7 +2,7 @@ Here are some pictures of the Eye of Sauron!
 
 Just the photo.
 
-![Eye of Sauron](Mordor/eye.jpg)
+![Eye of Sauron](/Mordor/eye.jpg)
 
 With alt.
 
