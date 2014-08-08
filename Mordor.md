@@ -6,7 +6,7 @@ Just the photo.
 
 With alt.
 
-[[/Mordor/eye.jpg|alt=Eye of Sauron]]
+[[./Mordor/eye.jpg|alt=Eye of Sauron]]
 
 With frame and caption.
 
