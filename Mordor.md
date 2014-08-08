@@ -4,9 +4,11 @@ Just the photo.
 
 ![Eye of Sauron](https://raw.github.com/mojombo/gollum-demo/master/Mordor/eye.jpg)
 
+[[/Mordor/eye.jpg]]
+
 With alt.
 
-[[eye.jpg|alt=Eye of Sauron]]
+[[/Mordor/eye.jpg|alt=Eye of Sauron]]
 
 With frame and caption.
 
