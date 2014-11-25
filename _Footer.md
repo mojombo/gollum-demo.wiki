@@ -3,7 +3,7 @@
 # Dupa
 
 how
-**shit** 
+**shit** :)
 
 > 1. * wtf
 
