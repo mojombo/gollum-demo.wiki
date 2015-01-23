@@ -1,1 +1,4 @@
 # WHY ARE THE COOKIES GONE!?
+
+*foo
+*bar
