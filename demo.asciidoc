@@ -1,4 +1,4 @@
-![image](wiki/Mordor/eye.jpg)
+![image](gollum-demo/Mordor/eye.jpg)
 
 TEST TITLE
 ************
