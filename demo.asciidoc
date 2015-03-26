@@ -1,4 +1,4 @@
-![image](Mordor/eye.jpg)
+![image](wiki/Mordor/eye.jpg)
 
 TEST TITLE
 ************
