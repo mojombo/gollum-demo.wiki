@@ -1,5 +1,8 @@
 test sidebar 
 
+# Kampe
+_Test_
+
 [[demo]]
 
 [[mediawiki-test]]
