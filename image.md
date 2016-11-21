@@ -3,4 +3,4 @@ One
 Two
 [[Mordor/eye.jpg]]
 
-![Mordor](../../blob/master/Mordor/eye.jpg?raw=true)
+![Mordor](../blob/master/Mordor/eye.jpg?raw=true)
