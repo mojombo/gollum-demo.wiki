@@ -9,7 +9,7 @@ raar test sdfgsdf gsdfg fdsg 5654645 hjf j
 
 test
 
-[[Mediawiki test]]
+[[mediawiki-test]]
 
 change
 
