@@ -17,7 +17,7 @@ $\frac{1}{4}$
 
 fadvaddf
 
-```math #yourmathlabel
-a + b = c
+```math_def
+\newcommand{\foo}{Foo}
 ```
 
