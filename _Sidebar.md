@@ -3,7 +3,7 @@ test sidebar
 # Kampe
 _Test_
 
-[[demo]]
+[[demo1]]
 
 [[mediawiki-test]]
 
