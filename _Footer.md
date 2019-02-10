@@ -4,8 +4,8 @@
 typing
 
 how
-**shit** :)
-
+# Heading in the footer
+## Markdown seems to work ok.
 > 1. * wtf
 
 ***
